@@ -11,319 +11,193 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 
 <style>
-  :root {
-    --primary: #1B2A4A;
-    --gold: #C5A059;
-    --bg-light: #F8F6F0;
-    --card-bg: #FFFFFF;
-    --text-color: #2C2C2C;
-    --text-muted: #6B635B;
-  }
+/* CSS Melhorado: Organização e Leitura, sem mudar a estrutura original */
+body { 
+  margin: 0; 
+  padding: 0; 
+  font-family: 'Lora', Georgia, serif; 
+  text-align: center; 
+  background-color: #F9F7F3; /* Fundo levemente mais suave */
+  color: #333333;
+  line-height: 1.8;
+} 
 
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
+header { 
+  background-color: #1A2530; /* Azul marinho elegante */
+  color: #FFFFFF; 
+  padding: 60px 20px; 
+  border-bottom: 5px solid #D4AF37; /* Dourado clássico */
+}
 
-  body { 
-    font-family: 'Lora', Georgia, serif; 
-    background-color: var(--bg-light);
-    color: var(--text-color);
-    line-height: 1.7;
-  } 
+header h1 { 
+  font-family: 'Cinzel', serif; 
+  letter-spacing: 2px; 
+  font-size: 2.8rem; 
+  margin: 0 0 15px 0; 
+  color: #F4EFEA;
+}
 
-  /* Header e Navegação */
-  header { 
-    background-color: var(--primary); 
-    color: #FFF; 
-    padding: 50px 20px 40px; 
-    text-align: center;
-    border-bottom: 4px solid var(--gold);
-    position: relative;
-  }
+header img { 
+  width: 180px; 
+  height: 180px; 
+  margin: 20px auto; 
+  display: block; 
+  border-radius: 50%; /* Foto de capa circular para dar estilo */
+  border: 4px solid #D4AF37;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+} 
 
-  header h1 { 
-    font-family: 'Cinzel', serif; 
-    letter-spacing: 2px; 
-    font-size: 2.5rem; 
-    margin-bottom: 15px; 
-    color: #FFF;
-  }
+header p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #E2E2E2;
+}
 
-  .header-img { 
-    width: 120px; 
-    height: 120px; 
-    margin: 0 auto 15px; 
-    display: block; 
-    border-radius: 50%; 
-    border: 3px solid var(--gold);
-    object-fit: cover;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-  } 
+main { 
+  max-width: 900px; /* Limita a largura para melhor leitura */
+  margin: 0 auto;
+  padding: 50px 20px; 
+} 
 
-  header p {
-    font-size: 1.1rem;
-    color: #E0E0E0;
-    max-width: 600px;
-    margin: 0 auto;
-  }
+main img { 
+  max-width: 100%; 
+  width: 600px; 
+  height: 350px; /* Altura fixa para manter as fotos alinhadas */
+  object-fit: cover; /* Evita que a foto estique */
+  border-radius: 10px; 
+  margin: 30px auto; 
+  display: block; 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+  border: 1px solid #EAEAEA;
+}
 
-  /* Conteúdo Principal */
-  main { 
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 40px 20px; 
-  } 
+p { 
+  max-width: 800px; 
+  margin: 0 auto 25px auto; 
+  text-align: justify; /* Texto justificado para visual de livro/blog */
+  font-size: 1.1rem; 
+}
 
-  /* Layout de Grade para Posts */
-  .grid-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 30px;
-  }
+h2 { 
+  margin-top: 60px; 
+  color: #1A2530; 
+  font-family: 'Cinzel', serif; 
+  font-size: 2rem; 
+  margin-bottom: 5px;
+}
 
-  /* Cards dos Artigos */
-  article {
-    background-color: var(--card-bg);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-    border: 1px solid #EAE3D9;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    display: flex;
-    flex-direction: column;
-  }
+/* Sublinhado decorativo embaixo dos títulos */
+h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #D4AF37;
+  margin: 10px auto 0 auto;
+}
 
-  article:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-  }
+.autor { 
+  font-style: italic; 
+  font-size: 0.9em; 
+  color: #888888; 
+  margin-bottom: 25px; 
+  text-align: center;
+}
 
-  .article-img-wrapper {
-    width: 100%;
-    height: 220px;
-    overflow: hidden;
-    background-color: #EEE;
-  }
-
-  article img { 
-    width: 100%; 
-    height: 100%; 
-    object-fit: cover;
-    transition: transform 0.5s ease;
-  }
-
-  article:hover img {
-    transform: scale(1.05);
-  }
-
-  .content {
-    padding: 25px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-  }
-
-  h2 { 
-    color: var(--primary); 
-    font-family: 'Cinzel', serif; 
-    font-size: 1.35rem; 
-    margin-bottom: 8px;
-    line-height: 1.3;
-  }
-
-  .autor { 
-    font-style: italic; 
-    font-size: 0.85rem; 
-    color: var(--gold); 
-    font-weight: 600;
-    margin-bottom: 15px; 
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-
-  p { 
-    font-size: 0.98rem; 
-    color: var(--text-color);
-  }
-
-  p + p {
-    margin-top: 12px;
-  }
-
-  /* Citação Destacada */
-  .quote-card {
-    grid-column: 1 / -1;
-    background-color: var(--primary);
-    color: #FFF;
-    padding: 40px 30px;
-    border-radius: 12px;
-    text-align: center;
-    border-left: 6px solid var(--gold);
-  }
-
-  .quote-card h2 {
-    color: var(--gold);
-    margin-bottom: 10px;
-  }
-
-  .quote-card blockquote {
-    font-size: 1.2rem;
-    font-style: italic;
-    max-width: 800px;
-    margin: 0 auto 15px;
-  }
-
-  /* Rodapé */
-  footer {
-    text-align: center;
-    padding: 30px 20px;
-    background-color: #ECE6DD;
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    margin-top: 40px;
-    border-top: 1px solid #DDD;
-  }
+/* Detalhe visual para a última citação */
+.citacao {
+  font-size: 1.3rem;
+  font-style: italic;
+  text-align: center;
+  color: #555;
+  margin: 40px auto;
+  padding: 20px;
+  border-left: 4px solid #D4AF37;
+  border-right: 4px solid #D4AF37;
+  background-color: #FFF;
+}
 </style>
 </head>
 <body>
 
 <header>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/The_Parthenon_in_Athens.jpg/640px-The_Parthenon_in_Athens.jpg" alt="Parthenon na Grécia" class="header-img">
-  <h1>O Fascinante Mundo da Mitologia Grega</h1>
-  <p>Conhecimentos sobre os deuses, heróis e monstros da Grécia Antiga</p>
+<h1>O Fascinante Mundo da Mitologia Grega</h1>
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Templo na Grécia">
+<p>Irei compartilhar o meu conhecimento sobre os deuses, heróis e monstros da Grécia Antiga</p>
 </header>
 
 <main>
-  <div class="grid-container">
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Zeus_Otricoli_Pio-Clementino_Inv257.jpg/480px-Zeus_Otricoli_Pio-Clementino_Inv257.jpg" alt="Busto de Zeus">
-      </div>
-      <div class="content">
-        <h2>Origem dos Deuses Olimpianos</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>A mitologia grega é um conjunto de narrativas sobre a origem do mundo, a vida dos deuses, heróis e criaturas mitológicas. Segundo os mitos, no princípio existia apenas o Caos. Dele surgiram as primeiras divindades, como Gaia e Urano.</p>
-        <p>Mais tarde, Cronos assumiu o controle do universo, mas foi derrotado por seu próprio filho, Zeus. Zeus e seus irmãos estabeleceram-se no Monte Olimpo.</p>
-      </div>
-    </article>
+<h2>Sobre a Origem dos Deuses Olimpianos</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1599839619722-39751411ea63?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estátua de Zeus">
+<p>A mitologia grega é um conjunto de narrativas sobre a origem do mundo, a vida dos deuses, heróis e criaturas mitológicas. Segundo os mitos, no princípio existia apenas o Caos. Dele surgiram as primeiras divindades, como Gaia (a Terra) e Urano (o Céu).</p>
+<p>Mais tarde, Cronos, um dos Titãs, assumiu o controle do universo, mas foi derrotado por seu próprio filho, Zeus. Zeus e seus irmãos — como Poseidon, Hades, Hera, Deméter e Héstia — estabeleceram-se no Monte Olimpo, a montanha mais alta da Grécia, tornando-se os principais deuses do panteão.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/640px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg" alt="O Nascimento de Vênus / Afrodite">
-      </div>
-      <div class="content">
-        <h2>Afrodite: Deusa do Amor e da Beleza</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Afrodite é a deusa do amor, da beleza, da atração e da fertilidade. Segundo os relatos mais antigos, ela nasceu das espumas do mar próximo à ilha de Chipre. Sua beleza impressionante era capaz de encantar deuses e mortais.</p>
-      </div>
-    </article>
+<h2>Afrodite: A Deusa do Amor e da Beleza</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1603504386765-b1a77470fcf1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Escultura feminina clássica">
+<p>Afrodite é a deusa do amor, da beleza, da atração e da fertilidade. Segundo os relatos mais antigos, ela nasceu das espumas do mar próximo à ilha de Chipre. Sua beleza impressionante era capaz de encantar deuses e mortais, tornando-a uma das figuras mais influentes do panteão olímpico.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Hades_and_Cerberus.jpg/480px-Hades_and_Cerberus.jpg" alt="Estátua de Hades e Cerberus">
-      </div>
-      <div class="content">
-        <h2>Hades e o Reino do Submundo</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Irmão de Zeus e Poseidon, Hades é o soberano do Submundo, para onde vão as almas dos mortos. Não era visto como maligno, mas sim como um juiz firme e rigoroso que mantinha o equilíbrio do mundo invisível guardado pelo cão Cerberus.</p>
-      </div>
-    </article>
+<h2>Hades e o Reino do Submundo</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1544084944-15269ec7b5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ruínas escuras e misteriosas">
+<p>Irmão de Zeus e Poseidon, Hades é o soberano do Submundo, o reino para onde vão as almas dos mortos. Diferente de como costuma ser retratado no cinema, Hades não era visto como uma figura maligna pelos gregos, mas sim como um juiz firme e rigoroso que mantinha o equilíbrio do mundo invisível guardado pelo cão Cerberus.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/The_Rape_of_Proserpina_Bernini_2017.jpg/480px-The_Rape_of_Proserpina_Bernini_2017.jpg" alt="Estátua de Perséfone e Hades">
-      </div>
-      <div class="content">
-        <h2>Perséfone e as Estações do Ano</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Perséfone foi levada por Hades para o Submundo. Sua mãe, Deméter (deusa da agricultura), desolada, negligenciou a terra, fazendo com que as plantas morressem.</p>
-        <p>Acordou-se que Perséfone passaria metade do ano no Submundo (inverno) e metade com sua mãe (primavera/verão).</p>
-      </div>
-    </article>
+<h2>O Mito de Perséfone e as Estações do Ano</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Natureza e estações">
+<p>A história de Perséfone explica como os antigos gregos entendiam a mudança das estações do ano. Perséfone, filha da deusa da agricultura Deméter, foi levada por Hades para o Submundo para se tornar sua rainha. Desolada com o desaparecimento da filha, Deméter negligenciou a terra, fazendo com que as plantas morressem.</p>
+<p>Acordou-se que Perséfone passaria metade do ano no Submundo e metade com sua mãe. Quando ela volta para o Submundo, a tristeza de Deméter traz o inverno; quando ela retorna, a terra volta a florescer.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Athena_Parthenos_Altemps_Inv8622.jpg/480px-Athena_Parthenos_Altemps_Inv8622.jpg" alt="Estátua da Deusa Atena">
-      </div>
-      <div class="content">
-        <h2>Atena: Sabedoria e Estratégia</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Nascida diretamente da cabeça de Zeus já adulta e vestida com sua armadura, Atena é a patrona da sabedoria, da justiça e da guerra estratégica, representando o raciocínio em contraste com a violência impulsiva.</p>
-      </div>
-    </article>
+<h2>Atena: Deusa da Sabedoria e da Estratégia</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1589139591461-1e967a5bb833?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estátua de Atena">
+<p>Nascida diretamente da cabeça de Zeus já adulta e vestida com sua armadura, Atena é a patrona da sabedoria, do conhecimento, da justiça e da guerra estratégica. Protetora da cidade de Atenas, ela representava o uso do raciocínio e da diplomacia em contraste com a violência impulsiva.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Poseidon_Louvre_Ma470.jpg/480px-Poseidon_Louvre_Ma470.jpg" alt="Estátua de Poseidon">
-      </div>
-      <div class="content">
-        <h2>Poseidon: Domínio dos Oceanos</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Poseidon é o poderoso deus dos mares, das tempestades e dos terremotos. Empunhando seu tridente lendário, governava as águas e era temido pelos marinheiros gregos.</p>
-      </div>
-    </article>
+<h2>Poseidon e o Domínio dos Oceanos</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1498623116890-37e912163d5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oceano tempestuoso">
+<p>Poseidon é o poderoso deus dos mares, das tempestades e dos terremotos. Empunhando seu tridente lendário, ele governava as águas e era temido pelos marinheiros gregos, que faziam oferendas para garantir viagens seguras e mar calmo.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Pandora_by_J.W.Waterhouse_1896.jpg/480px-Pandora_by_J.W.Waterhouse_1896.jpg" alt="Pandora e a Caixa Mitológica">
-      </div>
-      <div class="content">
-        <h2>A Caixa de Pandora e a Esperança</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Pandora recebeu uma caixa com todos os males do mundo, com a instrução de nunca abrir. Movida pela curiosidade, abriu-a, libertando as dores sobre a humanidade, restando no fundo apenas a Esperança.</p>
-      </div>
-    </article>
+<h2>A Caixa de Pandora e a Esperança</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1533446077395-88540960ea73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jarro ou vaso antigo">
+<p>Na mitologia, Pandora foi a primeira mulher criada pelos deuses por ordem de Zeus. Ela recebeu um jarro (popularmente conhecido como caixa) que continha todos os males do mundo, como doenças, inveja e discórdia, com a instrução de nunca o abrir.</p>
+<p>Movida pela curiosidade, Pandora abriu a tampa, libertando todas as dores sobre a humanidade. Assustada, ela fechou a caixa rapidamente, deixando no fundo apenas uma única coisa: a Esperança.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Medusa_by_Caravaggio_-_Uffizi.jpg/480px-Medusa_by_Caravaggio_-_Uffizi.jpg" alt="Pintura da Medusa">
-      </div>
-      <div class="content">
-        <h2>O Mito da Medusa e Perseu</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>A Medusa transformava em pedra quem olhasse seus olhos. Perseu usou um escudo espelhado dado por Atena para enxergar apenas seu reflexo, derrotando-a sem ser petrificado.</p>
-      </div>
-    </article>
+<h2>O Mito da Medusa e o Herói Perseu</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1620959828551-76856525eeff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Escultura de pedra clássica">
+<p>A Medusa era uma das três Górgonas, criaturas com serpentes no lugar de cabelos e o poder de transformar em pedra qualquer mortal que olhasse diretamente em seus olhos.</p>
+<p>O herói Perseu recebeu a missão de derrotá-la e utilizou o escudo espelhado dado pela deusa Atena para enxergar apenas o reflexo do monstro, conseguindo vencê-la sem ser petrificado.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hercules_Farnese_MAN_Napoli_inv6001_n01.jpg/480px-Hercules_Farnese_MAN_Napoli_inv6001_n01.jpg" alt="Estátua de Hércules">
-      </div>
-      <div class="content">
-        <h2>Os Doze Trabalhos de Hércules</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Para expiar um erro, Hércules cumpriu doze tarefas impossíveis, incluindo derrotar o Leão de Nemeia, a Hidra de Lerna e capturar Cerberus, alcançando assim a imortalidade.</p>
-      </div>
-    </article>
+<h2>Os Doze Trabalhos de Hércules</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1616182103433-f54f494a87c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mosaico grego antigo">
+<p>Hércules (ou Héracles) é um dos maiores heróis da mitologia grega, famoso por sua força extraordinária. Como expiação por um momento de loucura provocado pela deusa Hera, ele teve que cumprir doze tarefas impossíveis impostas pelo rei Euristeu.</p>
+<p>Entre esses desafios estavam derrotar o Leão de Nemeia, cuja pele era impenetrável, vencer a terrível Hidra de Lerna e capturar Cerberus, o cão de três cabeças guardião do Submundo. Apenas com bravura e inteligência o herói conseguiu alcançar a imortalidade.</p>
 
-    <article>
-      <div class="article-img-wrapper">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Lament_for_Icarus_Draper.jpg/640px-Lament_for_Icarus_Draper.jpg" alt="Pintura da Queda de Ícaro">
-      </div>
-      <div class="content">
-        <h2>A Queda de Ícaro</h2>
-        <p class="autor">Por: Nathan Nunes</p>
-        <p>Usando asas de cera, Ícaro voou perto demais do Sol desobedecendo seu pai. A cera derreteu e ele caiu no mar. O mito simboliza o perigo do excesso de orgulho e imprudência.</p>
-      </div>
-    </article>
+<h2>A Queda de Ícaro e o Alerta sobre a Ambição</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<img src="https://images.unsplash.com/photo-1502484439077-ed0b8bf930ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Penas no céu">
+<p>Dédalo, um grande inventor grego, construiu asas feitas de penas e cera para que ele e seu filho, Ícaro, pudessem escapar do labirinto de Creta. Dédalo alertou o filho para não voar muito perto do Sol, pois o calor derreteria a cera. Encantado com a sensação de voar, Ícaro desobedeceu ao pai e subiu alto demais; a cera derreteu e ele caiu no mar. O mito tornou-se um símbolo do perigo do excesso de orgulho e da imprudência.</p>
 
-    <!-- Sessão de Citação em Destaque -->
-    <div class="quote-card">
-      <h2>A Evolução das Narrativas Mitológicas</h2>
-      <p class="autor" style="color: #FFF;">Por: Nathan Nunes</p>
-      <blockquote>"Cada narrativa da mitologia grega mostra que reinterpretar velhos símbolos sem perder sua essência também é uma forma de reflexão humana."</blockquote>
-      <p>Os gregos viam seus deuses como seres humanos imperfeitos, o que permitia compreender as incertezas da própria vida cotidiana através de suas histórias.</p>
-    </div>
+<h2>Os Mitos nos Tempos Atuais</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<p>A mitologia grega continua extremamente viva no mundo moderno, inspirando livros, filmes e videogames de grande sucesso. Franquias como Percy Jackson e jogos como God of War e Hades traduzem essas histórias para novas gerações, provando o valor duradouro dos mitos gregos na cultura pop atual.</p> 
 
-  </div>
+<h2>A Evolução das Narrativas Mitológicas</h2> 
+<p class="autor">Por: Nathan Nunes</p> 
+<p class="citacao">"Cada narrativa da mitologia grega mostra que reinterpretar velhos símbolos sem perder sua essência também é uma forma de reflexão humana."</p>
+<p>Ao longo da história, dramaturgos transformavam os mitos para discutir a moralidade da época. A evolução desses contos revela que a verdadeira força do mito está em sua capacidade de se reinventar constantemente.</p>
+
+<h2>Humanidade e Imperfeição dos Deuses</h2>
+<p class="autor">Por: Nathan Nunes</p>
+<p>Os gregos antigos não viam seus deuses como seres perfeitos ou infalíveis. Eles possuíam sentimentos intensos, cometiam erros, sentiam ciúmes e orgulho. Essa humanização permitia que as pessoas usassem as histórias divinas para compreender as incertezas e paixões da própria vida cotidiana.</p>
+
 </main>
-
-<footer>
-  <p>&copy; Blog de Mitologia Grega - Criado por Nathan Nunes</p>
-</footer>
-
 </body>
 </html>
