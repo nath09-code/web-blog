@@ -1,203 +1,206 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head> 
-<meta charset="UTF-8"> 
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title>Blog - Mitologia Grega</title>
-
-<!-- Fontes do Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-<style>
-/* CSS Melhorado: Organização e Leitura, sem mudar a estrutura original */
-body { 
-  margin: 0; 
-  padding: 0; 
-  font-family: 'Lora', Georgia, serif; 
-  text-align: center; 
-  background-color: #F9F7F3; /* Fundo levemente mais suave */
-  color: #333333;
-  line-height: 1.8;
-} 
-
-header { 
-  background-color: #1A2530; /* Azul marinho elegante */
-  color: #FFFFFF; 
-  padding: 60px 20px; 
-  border-bottom: 5px solid #D4AF37; /* Dourado clássico */
-}
-
-header h1 { 
-  font-family: 'Cinzel', serif; 
-  letter-spacing: 2px; 
-  font-size: 2.8rem; 
-  margin: 0 0 15px 0; 
-  color: #F4EFEA;
-}
-
-header img { 
-  width: 180px; 
-  height: 180px; 
-  margin: 20px auto; 
-  display: block; 
-  border-radius: 50%; /* Foto de capa circular para dar estilo */
-  border: 4px solid #D4AF37;
-  object-fit: cover;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-} 
-
-header p {
-  font-size: 1.1rem;
-  max-width: 600px;
-  margin: 0 auto;
-  color: #E2E2E2;
-}
-
-main { 
-  max-width: 900px; /* Limita a largura para melhor leitura */
-  margin: 0 auto;
-  padding: 50px 20px; 
-} 
-
-main img { 
-  max-width: 100%; 
-  width: 600px; 
-  height: 350px; /* Altura fixa para manter as fotos alinhadas */
-  object-fit: cover; /* Evita que a foto estique */
-  border-radius: 10px; 
-  margin: 30px auto; 
-  display: block; 
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
-  border: 1px solid #EAEAEA;
-}
-
-p { 
-  max-width: 800px; 
-  margin: 0 auto 25px auto; 
-  text-align: justify; /* Texto justificado para visual de livro/blog */
-  font-size: 1.1rem; 
-}
-
-h2 { 
-  margin-top: 60px; 
-  color: #1A2530; 
-  font-family: 'Cinzel', serif; 
-  font-size: 2rem; 
-  margin-bottom: 5px;
-}
-
-/* Sublinhado decorativo embaixo dos títulos */
-h2::after {
-  content: '';
-  display: block;
-  width: 60px;
-  height: 3px;
-  background-color: #D4AF37;
-  margin: 10px auto 0 auto;
-}
-
-.autor { 
-  font-style: italic; 
-  font-size: 0.9em; 
-  color: #888888; 
-  margin-bottom: 25px; 
-  text-align: center;
-}
-
-/* Detalhe visual para a última citação */
-.citacao {
-  font-size: 1.3rem;
-  font-style: italic;
-  text-align: center;
-  color: #555;
-  margin: 40px auto;
-  padding: 20px;
-  border-left: 4px solid #D4AF37;
-  border-right: 4px solid #D4AF37;
-  background-color: #FFF;
-}
-</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Mitologia Grega</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body { 
+      margin: 0; 
+      padding: 0; 
+      font-family: 'Lora', Georgia, serif; 
+      text-align: center; 
+      background-color: #F4EFEA;
+      color: #2C2C2C;
+    } 
+    header { 
+      background-color: #1B2A4A; 
+      color: #F4EFEA; 
+      padding: 40px 20px; 
+      border-bottom: 4px solid #C5A059;
+    }
+    header h1 { 
+      font-family: 'Cinzel', serif; 
+      letter-spacing: 2px; 
+      font-size: 2.4rem; 
+      margin: 0 0 10px 0; 
+      color: #F4EFEA;
+    }
+    header img { 
+      width: 140px; 
+      height: auto; 
+      margin: 20px auto; 
+      display: block; 
+      border-radius: 8px; 
+      border: 2px solid #C5A059;
+    }
+    main { 
+      background-color: #F4EFEA; 
+      color: #2C2C2C; 
+      padding: 40px 20px; 
+      max-width: 900px;
+      margin: 0 auto;
+    } 
+    main img { 
+      max-width: 100%; 
+      width: 500px; 
+      height: auto; 
+      border-radius: 8px; 
+      margin: 20px auto; 
+      display: block; 
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15); 
+      border: 1px solid #D1C7BD;
+    }
+    p { 
+      max-width: 800px; 
+      margin: 0 auto 25px auto; 
+      line-height: 1.8; 
+      text-align: justify; 
+      font-size: 1.05rem; 
+    }
+    header p {
+      text-align: center;
+    }
+    h2 { 
+      margin-top: 55px; 
+      color: #1B2A4A; 
+      font-family: 'Cinzel', serif; 
+      font-size: 1.7rem; 
+      border-bottom: 2px solid #C5A059;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .autor { 
+      font-style: italic; 
+      font-size: 0.95em; 
+      color: #7A6B5D; 
+      margin-bottom: 15px; 
+      text-align: center;
+    }
+    blockquote {
+      font-style: italic;
+      background: #EAE3DC;
+      border-left: 4px solid #C5A059;
+      margin: 20px auto;
+      padding: 15px 20px;
+      max-width: 800px;
+      text-align: left;
+    }
+  </style>
 </head>
 <body>
+  <header>
+    <h1>O Fascinante Mundo da Mitologia Grega</h1>
+    <img src="cabeçalho.jpeg" alt="Parthenon na Grécia">
+    <p>Irei compartilhar o meu conhecimento sobre os deuses, heróis e monstros da Grécia Antiga</p>
+  </header>
 
-<header>
-<h1>O Fascinante Mundo da Mitologia Grega</h1>
-<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Templo na Grécia">
-<p>Irei compartilhar o meu conhecimento sobre os deuses, heróis e monstros da Grécia Antiga</p>
-</header>
+  <main>
+    <article>
+      <h2>Sobre a Origem dos Deuses Olimpianos</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="zeus.jpeg" alt="Zeus, o Rei dos Deuses">
+      <p>A mitologia grega é um conjunto de narrativas sobre a origem do mundo, a vida dos deuses, heróis e criaturas mitológicas. Segundo os mitos, no princípio existia apenas o Caos. Dele surgiram as primeiras divindades, como Gaia (a Terra) e Urano (o Céu).</p>
+      <img src="titanomaquia.jpeg" alt="A Titanomaquia">
+      <p>Mais tarde, Cronos, um dos Titãs, assumiu o controle do universo, mas foi derrotado por seu próprio filho, Zeus. Zeus e seus irmãos — como Poseidon, Hades, Hera, Deméter e Héstia — responderam ao comando no Monte Olimpo, a montanha mais alta da Grécia, tornando-se os principais deuses do panteão.</p>
+    </article>
 
-<main>
+    <article>
+      <h2>Afrodite: A Deusa do Amor e da Beleza</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="nascimento de venus.jpg" alt="O Nascimento de Vênus / Afrodite">
+      <p>Afrodite é a deusa do amor, da beleza, da atração e da fertilidade. Segundo os relatos mais antigos, ela nasceu das espumas do mar próximo à ilha de Chipre. Sua beleza impressionante era capaz de encantar deuses e mortais, tornando-a uma das figuras mais influentes do panteão olímpico.</p>
+    </article>
 
-<h2>Sobre a Origem dos Deuses Olimpianos</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1599839619722-39751411ea63?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estátua de Zeus">
-<p>A mitologia grega é um conjunto de narrativas sobre a origem do mundo, a vida dos deuses, heróis e criaturas mitológicas. Segundo os mitos, no princípio existia apenas o Caos. Dele surgiram as primeiras divindades, como Gaia (a Terra) e Urano (o Céu).</p>
-<p>Mais tarde, Cronos, um dos Titãs, assumiu o controle do universo, mas foi derrotado por seu próprio filho, Zeus. Zeus e seus irmãos — como Poseidon, Hades, Hera, Deméter e Héstia — estabeleceram-se no Monte Olimpo, a montanha mais alta da Grécia, tornando-se os principais deuses do panteão.</p>
+    <article>
+      <h2>Hades e o Reino do Submundo</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="hades.jpg" alt="Estátua de Hades e Cerberus">
+      <p>Irmão de Zeus e Poseidon, Hades é o soberano do Submundo, o reino para onde vão as almas dos mortos. Diferente de como costuma ser retratado no cinema, Hades não era visto como uma figura maligna pelos gregos, mas sim como um juiz firme e rigoroso que mantinha o equilíbrio do mundo invisível guardado pelo cão Cerberus.</p>
+    </article>
 
-<h2>Afrodite: A Deusa do Amor e da Beleza</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1603504386765-b1a77470fcf1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Escultura feminina clássica">
-<p>Afrodite é a deusa do amor, da beleza, da atração e da fertilidade. Segundo os relatos mais antigos, ela nasceu das espumas do mar próximo à ilha de Chipre. Sua beleza impressionante era capaz de encantar deuses e mortais, tornando-a uma das figuras mais influentes do panteão olímpico.</p>
+    <article>
+      <h2>O Mito de Perséfone e as Estações do Ano</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="hades e persefone.jpeg" alt="Estátua de Perséfone e Hades">
+      <p>A história de Perséfone explica como os antigos gregos entendiam a mudança das estações do ano. Perséfone, filha da deusa da agricultura Deméter, foi levada por Hades para o Submundo para se tornar sua rainha. Desolada com o desaparecimento da filha, Deméter negligenciou a terra, fazendo com que as plantas morressem.</p>
+      <img src="persefone 2.jpg" alt="O Retorno de Perséfone à Superfície">
+      <p>Acordou-se que Perséfone passaria metade do ano no Submundo e metade com sua mãe. Quando ela volta para o Submundo, a tristeza de Deméter traz o inverno; quando ela retorna, a terra volta a florescer.</p>
+    </article>
 
-<h2>Hades e o Reino do Submundo</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1544084944-15269ec7b5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ruínas escuras e misteriosas">
-<p>Irmão de Zeus e Poseidon, Hades é o soberano do Submundo, o reino para onde vão as almas dos mortos. Diferente de como costuma ser retratado no cinema, Hades não era visto como uma figura maligna pelos gregos, mas sim como um juiz firme e rigoroso que mantinha o equilíbrio do mundo invisível guardado pelo cão Cerberus.</p>
+    <article>
+      <h2>Atena: Deusa da Sabedoria e da Estratégia</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="atena.jpg" alt="Estátua da Deusa Atena">
+      <p>Nascida diretamente da cabeça de Zeus já adulta e vestida com sua armadura, Atena é a patrona da sabedoria, do conhecimento, da justiça e da guerra estratégica. Protetora da cidade de Atenas, ela representava o uso do raciocínio e da diplomacia em contraste com a violência impulsiva.</p>
+    </article>
 
-<h2>O Mito de Perséfone e as Estações do Ano</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Natureza e estações">
-<p>A história de Perséfone explica como os antigos gregos entendiam a mudança das estações do ano. Perséfone, filha da deusa da agricultura Deméter, foi levada por Hades para o Submundo para se tornar sua rainha. Desolada com o desaparecimento da filha, Deméter negligenciou a terra, fazendo com que as plantas morressem.</p>
-<p>Acordou-se que Perséfone passaria metade do ano no Submundo e metade com sua mãe. Quando ela volta para o Submundo, a tristeza de Deméter traz o inverno; quando ela retorna, a terra volta a florescer.</p>
+    <article>
+      <h2>Poseidon e o Domínio dos Oceanos</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="poseindon.jpeg" alt="Estátua de Poseidon">
+      <p>Poseidon é o poderoso deus dos mares, das tempestades e dos terremotos. Empunhando seu tridente lendário, ele governava as águas e era temido pelos marinheiros gregos, que faziam oferendas para garantir viagens seguras e mar calmo.</p>
+    </article>
 
-<h2>Atena: Deusa da Sabedoria e da Estratégia</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1589139591461-1e967a5bb833?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estátua de Atena">
-<p>Nascida diretamente da cabeça de Zeus já adulta e vestida com sua armadura, Atena é a patrona da sabedoria, do conhecimento, da justiça e da guerra estratégica. Protetora da cidade de Atenas, ela representava o uso do raciocínio e da diplomacia em contraste com a violência impulsiva.</p>
+    <article>
+      <h2>A Caixa de Pandora e a Esperança</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="pandora 1.jpeg" alt="Pandora e a Caixa Mitológica">
+      <p>Na mitologia, Pandora foi a primeira mulher criada pelos deuses por ordem de Zeus. Ela recebeu um jarro (popularmente conhecido como caixa) que continha todos os males do mundo, como doenças, inveja e discórdia, com a instrução de nunca o abrir.</p>
+      <img src="pandora.jpg" alt="Pandora Abrindo a Caixa">
+      <p>Movida pela curiosidade, Pandora abriu a tampa, libertando todas as dores sobre a humanidade. Assustada, ela fechou a caixa rapidamente, deixando no fundo apenas uma única coisa: a Esperança.</p>
+    </article>
 
-<h2>Poseidon e o Domínio dos Oceanos</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1498623116890-37e912163d5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oceano tempestuoso">
-<p>Poseidon é o poderoso deus dos mares, das tempestades e dos terremotos. Empunhando seu tridente lendário, ele governava as águas e era temido pelos marinheiros gregos, que faziam oferendas para garantir viagens seguras e mar calmo.</p>
+    <article>
+      <h2>O Mito da Medusa e o Herói Perseu</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="medusa.jpeg" alt="Pintura da Medusa">
+      <p>A Medusa era uma das três Górgonas, criaturas com serpentes no lugar de cabelos e o poder de transformar em pedra qualquer mortal que olhasse diretamente em seus olhos.</p>
+      <img src="perseu.jpeg" alt="Estátua de Perseu com a Cabeça da Medusa">
+      <p>O herói Perseu recebeu a missão de derrotá-la e utilizou o escudo espelhado dado pela deusa Atena para enxergar apenas o reflexo do monstro, conseguindo vencê-la sem ser petrificado.</p>
+    </article>
 
-<h2>A Caixa de Pandora e a Esperança</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1533446077395-88540960ea73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jarro ou vaso antigo">
-<p>Na mitologia, Pandora foi a primeira mulher criada pelos deuses por ordem de Zeus. Ela recebeu um jarro (popularmente conhecido como caixa) que continha todos os males do mundo, como doenças, inveja e discórdia, com a instrução de nunca o abrir.</p>
-<p>Movida pela curiosidade, Pandora abriu a tampa, libertando todas as dores sobre a humanidade. Assustada, ela fechou a caixa rapidamente, deixando no fundo apenas uma única coisa: a Esperança.</p>
+    <article>
+      <h2>Os Doze Trabalhos de Hércules</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="hercules.jpeg" alt="Estátua de Hércules">
+      <p>Hércules (ou Héracles) é um dos maiores heróis da mitologia grega, famoso por sua força extraordinária. Como expiação por um momento de loucura provocado pela deusa Hera, ele teve que cumprir doze tarefas impossíveis impostas pelo rei Euristeu.</p>
+      <img src="hercules e hidra.jpg" alt="Hércules contra a Hidra de Lerna">
+      <p>Entre esses desafios estavam derrotar o Leão de Nemeia, cuja pele era impenetrável, vencer a terrível Hidra de Lerna e capturar Cerberus, o cão de três cabeças guardião do Submundo. Apenas com bravura e inteligência o herói conseguiu alcançar a imortalidade.</p>
+    </article>
 
-<h2>O Mito da Medusa e o Herói Perseu</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1620959828551-76856525eeff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Escultura de pedra clássica">
-<p>A Medusa era uma das três Górgonas, criaturas com serpentes no lugar de cabelos e o poder de transformar em pedra qualquer mortal que olhasse diretamente em seus olhos.</p>
-<p>O herói Perseu recebeu a missão de derrotá-la e utilizou o escudo espelhado dado pela deusa Atena para enxergar apenas o reflexo do monstro, conseguindo vencê-la sem ser petrificado.</p>
+    <article>
+      <h2>A Queda de Ícaro e o Alerta sobre a Ambição</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="icaro.jpeg" alt="Pintura da Queda de Ícaro">
+      <p>Dédalo, um grande inventor grego, construiu asas feitas de penas e cera para que ele e seu filho, Ícaro, pudessem escapar do labirinto de Creta. Dédalo alertou o filho para não voar muito perto do Sol, pois o calor derreteria a cera. Encantado com a sensação de voar, Ícaro desobedeceu ao pai e subiu alto demais; a cera derreteu e ele caiu no mar. O mito tornou-se um símbolo do perigo do excesso de orgulho e da imprudência.</p>
+    </article>
 
-<h2>Os Doze Trabalhos de Hércules</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1616182103433-f54f494a87c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mosaico grego antigo">
-<p>Hércules (ou Héracles) é um dos maiores heróis da mitologia grega, famoso por sua força extraordinária. Como expiação por um momento de loucura provocado pela deusa Hera, ele teve que cumprir doze tarefas impossíveis impostas pelo rei Euristeu.</p>
-<p>Entre esses desafios estavam derrotar o Leão de Nemeia, cuja pele era impenetrável, vencer a terrível Hidra de Lerna e capturar Cerberus, o cão de três cabeças guardião do Submundo. Apenas com bravura e inteligência o herói conseguiu alcançar a imortalidade.</p>
+    <article>
+      <h2>Os Mitos nos Tempos Atuais</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <img src="hercules e hidra.jpg" alt="Estátua de Hércules e a Hidra">
+      <p>A mitologia grega continua extremamente viva no mundo moderno, inspirando livros, filmes e videogames de grande sucesso. Franquias como Percy Jackson e jogos como God of War e Hades traduzem essas histórias para novas gerações, provando o valor duradouro dos mitos gregos na cultura pop atual.</p>
+    </article>
 
-<h2>A Queda de Ícaro e o Alerta sobre a Ambição</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<img src="https://images.unsplash.com/photo-1502484439077-ed0b8bf930ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Penas no céu">
-<p>Dédalo, um grande inventor grego, construiu asas feitas de penas e cera para que ele e seu filho, Ícaro, pudessem escapar do labirinto de Creta. Dédalo alertou o filho para não voar muito perto do Sol, pois o calor derreteria a cera. Encantado com a sensação de voar, Ícaro desobedeceu ao pai e subiu alto demais; a cera derreteu e ele caiu no mar. O mito tornou-se um símbolo do perigo do excesso de orgulho e da imprudência.</p>
+    <article>
+      <h2>A Evolução das Narrativas Mitológicas</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <blockquote>"Cada narrativa da mitologia grega mostra que reinterpretar velhos símbolos sem perder sua essência também é uma forma de reflexão humana."</blockquote>
+      <p>Ao longo da história, dramaturgos transformavam os mitos para discutir a moralidade da época. A evolução desses contos revela que a verdadeira força do mito está em sua capacidade de se reinventar constantemente.</p>
+    </article>
 
-<h2>Os Mitos nos Tempos Atuais</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<p>A mitologia grega continua extremamente viva no mundo moderno, inspirando livros, filmes e videogames de grande sucesso. Franquias como Percy Jackson e jogos como God of War e Hades traduzem essas histórias para novas gerações, provando o valor duradouro dos mitos gregos na cultura pop atual.</p> 
-
-<h2>A Evolução das Narrativas Mitológicas</h2> 
-<p class="autor">Por: Nathan Nunes</p> 
-<p class="citacao">"Cada narrativa da mitologia grega mostra que reinterpretar velhos símbolos sem perder sua essência também é uma forma de reflexão humana."</p>
-<p>Ao longo da história, dramaturgos transformavam os mitos para discutir a moralidade da época. A evolução desses contos revela que a verdadeira força do mito está em sua capacidade de se reinventar constantemente.</p>
-
-<h2>Humanidade e Imperfeição dos Deuses</h2>
-<p class="autor">Por: Nathan Nunes</p>
-<p>Os gregos antigos não viam seus deuses como seres perfeitos ou infalíveis. Eles possuíam sentimentos intensos, cometiam erros, sentiam ciúmes e orgulho. Essa humanização permitia que as pessoas usassem as histórias divinas para compreender as incertezas e paixões da própria vida cotidiana.</p>
-
-</main>
+    <article>
+      <h2>Humanidade e Imperfeição dos Deuses</h2>
+      <p class="autor">Por: Nathan Nunes</p>
+      <p>Os gregos antigos não viam seus deuses como seres perfeitos ou infalíveis. Eles possuíam sentimentos intensos, cometiam erros, sentiam ciúmes e orgulho. Essa humanização permitia que as pessoas usassem as histórias divinas para compreender as incertezas e paixões da própria vida cotidiana.</p>
+    </article>
+  </main>
 </body>
 </html>
